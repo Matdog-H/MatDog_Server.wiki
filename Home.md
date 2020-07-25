@@ -1,4 +1,6 @@
-### Matdog Server
+## Matdog Server
+
+### Base URL : 52.79.202.22
 
 - 로그인 / 회원가입
   - [로그인](https://github.com/Matdog-H/MatDog_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
