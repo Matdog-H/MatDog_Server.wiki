@@ -5,6 +5,8 @@
 - 로그인 / 회원가입
   - [로그인](https://github.com/Matdog-H/MatDog_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
   - [회원가입](https://github.com/Matdog-H/MatDog_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+  - [아이디 중복 검사](https://github.com/Matdog-H/MatDog_Server/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%EA%B2%80%EC%82%AC)
+
 
 - 공고
   - [공고 등록](https://github.com/Matdog-H/MatDog_Server/wiki/%EA%B3%B5%EA%B3%A0-%EB%93%B1%EB%A1%9D)
