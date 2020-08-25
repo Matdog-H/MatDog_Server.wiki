@@ -14,7 +14,7 @@
   - [공고 삭제](https://github.com/Matdog-H/MatDog_Server/wiki/%EA%B3%B5%EA%B3%A0-%EC%82%AD%EC%A0%9C)
   - [공고 가져오기](https://github.com/Matdog-H/MatDog_Server/wiki/%EA%B3%B5%EA%B3%A0-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
   - [공고 검색](https://github.com/Matdog-H/MatDog_Server/wiki/%EA%B3%B5%EA%B3%A0-%EA%B2%80%EC%83%89)
-  - [공고 좋아요]()
+  - [공고 좋아요](https://github.com/Matdog-H/MatDog_Server/wiki/%EA%B3%B5%EA%B3%A0-%EC%A2%8B%EC%95%84%EC%9A%94)
   - [공고 상세조회](https://github.com/Matdog-H/MatDog_Server/wiki/%EA%B3%B5%EA%B3%A0-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
 
 
