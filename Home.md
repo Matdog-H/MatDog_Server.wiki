@@ -20,7 +20,7 @@
 
 - 마이페이지
   - [내 정보 수정](https://github.com/Matdog-H/MatDog_Server/wiki/%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
-  - [찜 공고 리스트 가져오기]()
+  - [찜 공고 리스트 가져오기](https://github.com/Matdog-H/MatDog_Server/wiki/%EC%B0%9C-%EA%B3%B5%EA%B3%A0-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
   - [내가 쓴 공고 리스트 가져오기]()
 
 - [key value](https://github.com/Matdog-H/MatDog_Server/wiki/Key-Value)
