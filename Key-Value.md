@@ -28,5 +28,5 @@
 | ----- | ------------------------------------------------------------ |
 | id    | test                                                         |
 | pw    | 1234                                                         |
-| token | eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJNYXREb2ciLCJ1c2VySWR4IjoxMH0.gIBbXv81_NAPkA_gtgsDYLlU3ebDhKV4sifkBCli0Ek |
+| token |  |
 
